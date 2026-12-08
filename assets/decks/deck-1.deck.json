@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "deck-28b68b5d-169b-4bb1-85fd-eb51fd442924",
+  "name": "deck-1",
+  "face": {
+    "texturePath": "assets/textures/decks/deck-1/sheet-1.webp",
+    "columns": 1,
+    "rows": 1,
+    "cardCount": 1,
+    "cardWidthPx": 512,
+    "cardHeightPx": 716
+  },
+  "uniqueBacks": false,
+  "back": {
+    "kind": "single",
+    "texturePath": "/textures/card_back_custom.png"
+  },
+  "sideways": false,
+  "backIsHidden": false,
+  "cards": [
+    {
+      "cardId": "card-1",
+      "label": "Card 1",
+      "faceIndex": 0
+    }
+  ]
+}

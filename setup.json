@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 2,
+  "sceneId": "my-card-game",
+  "name": "My Card Game",
+  "environment": {
+    "tableSurfaceColor": "#8b5e34",
+    "tableSurfaceTextureAssetId": null,
+    "ambientColor": "#b8bdc2",
+    "fogEnabled": false,
+    "fogColor": "#000000",
+    "fogDensity": 0,
+    "skyboxAssetId": null,
+    "skyboxRotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "skyboxSpin": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "objects": [],
+  "zones": [],
+  "snapPoints": [],
+  "seatZones": [
+    {
+      "seat": "red",
+      "zones": [
+        {
+          "id": "seat-zone-red-0",
+          "position": {
+            "x": 0,
+            "y": 2.1422999999999996,
+            "z": 2.003
+          },
+          "size": {
+            "x": 1.5024,
+            "z": 0.5
+          },
+          "rotationY": 180
+        }
+      ],
+      "label": {
+        "position": {
+          "x": 0,
+          "y": 2.1422999999999996,
+          "z": 2.453
+        },
+        "size": {
+          "width": 1.2,
+          "height": 0.35
+        },
+        "rotationY": 180,
+        "fontSize": 0.3
+      }
+    },
+    {
+      "seat": "blue",
+      "zones": [
+        {
+          "id": "seat-zone-blue-0",
+          "position": {
+            "x": -1.6024,
+            "y": 2.1422999999999996,
+            "z": 2.003
+          },
+          "size": {
+            "x": 1.5024,
+            "z": 0.5
+          },
+          "rotationY": 180
+        }
+      ],
+      "label": {
+        "position": {
+          "x": -1.6024,
+          "y": 2.1422999999999996,
+          "z": 2.453
+        },
+        "size": {
+          "width": 1.2,
+          "height": 0.35
+        },
+        "rotationY": 180,
+        "fontSize": 0.3
+      }
+    },
+    {
+      "seat": "green",
+      "zones": [
+        {
+          "id": "seat-zone-green-0",
+          "position": {
+            "x": -2.003,
+            "y": 2.1422999999999996,
+            "z": 0.8012
+          },
+          "size": {
+            "x": 1.5024,
+            "z": 0.5
+          },
+          "rotationY": 90
+        }
+      ],
+      "label": {
+        "position": {
+          "x": -2.453,
+          "y": 2.1422999999999996,
+          "z": 0.8012
+        },
+        "size": {
+          "width": 1.2,
+          "height": 0.35
+        },
+        "rotationY": 90,
+        "fontSize": 0.3
+      }
+    },
+    {
+      "seat": "yellow",
+      "zones": [
+        {
+          "id": "seat-zone-yellow-0",
+          "position": {
+            "x": -2.003,
+            "y": 2.1422999999999996,
+            "z": -0.8012
+          },
+          "size": {
+            "x": 1.5024,
+            "z": 0.5
+          },
+          "rotationY": 90
+        }
+      ],
+      "label": {
+        "position": {
+          "x": -2.453,
+          "y": 2.1422999999999996,
+          "z": -0.8012
+        },
+        "size": {
+          "width": 1.2,
+          "height": 0.35
+        },
+        "rotationY": 90,
+        "fontSize": 0.3
+      }
+    },
+    {
+      "seat": "purple",
+      "zones": [
+        {
+          "id": "seat-zone-purple-0",
+          "position": {
+            "x": -1.6024,
+            "y": 2.1422999999999996,
+            "z": -2.003
+          },
+          "size": {
+            "x": 1.5024,
+            "z": 0.5
+          },
+          "rotationY": 0
+        }
+      ],
+      "label": {
+        "position": {
+          "x": -1.6024,
+          "y": 2.1422999999999996,
+          "z": -2.453
+        },
+        "size": {
+          "width": 1.2,
+          "height": 0.35
+        },
+        "rotationY": 0,
+        "fontSize": 0.3
+      }
+    },
+    {
+      "seat": "orange",
+      "zones": [
+        {
+          "id": "seat-zone-orange-0",
+          "position": {
+            "x": 0,
+            "y": 2.1422999999999996,
+            "z": -2.003
+          },
+          "size": {
+            "x": 1.5024,
+            "z": 0.5
+          },
+          "rotationY": 0
+        }
+      ],
+      "label": {
+        "position": {
+          "x": 0,
+          "y": 2.1422999999999996,
+          "z": -2.453
+        },
+        "size": {
+          "width": 1.2,
+          "height": 0.35
+        },
+        "rotationY": 0,
+        "fontSize": 0.3
+      }
+    },
+    {
+      "seat": "pink",
+      "zones": [
+        {
+          "id": "seat-zone-pink-0",
+          "position": {
+            "x": 1.6024,
+            "y": 2.1422999999999996,
+            "z": -2.003
+          },
+          "size": {
+            "x": 1.5024,
+            "z": 0.5
+          },
+          "rotationY": 0
+        }
+      ],
+      "label": {
+        "position": {
+          "x": 1.6024,
+          "y": 2.1422999999999996,
+          "z": -2.453
+        },
+        "size": {
+          "width": 1.2,
+          "height": 0.35
+        },
+        "rotationY": 0,
+        "fontSize": 0.3
+      }
+    },
+    {
+      "seat": "cyan",
+      "zones": [
+        {
+          "id": "seat-zone-cyan-0",
+          "position": {
+            "x": 2.003,
+            "y": 2.1422999999999996,
+            "z": -0.8012
+          },
+          "size": {
+            "x": 1.5024,
+            "z": 0.5
+          },
+          "rotationY": 270
+        }
+      ],
+      "label": {
+        "position": {
+          "x": 2.453,
+          "y": 2.1422999999999996,
+          "z": -0.8012
+        },
+        "size": {
+          "width": 1.2,
+          "height": 0.35
+        },
+        "rotationY": 270,
+        "fontSize": 0.3
+      }
+    },
+    {
+      "seat": "white",
+      "zones": [
+        {
+          "id": "seat-zone-white-0",
+          "position": {
+            "x": 2.003,
+            "y": 2.1422999999999996,
+            "z": 0.8012
+          },
+          "size": {
+            "x": 1.5024,
+            "z": 0.5
+          },
+          "rotationY": 270
+        }
+      ],
+      "label": {
+        "position": {
+          "x": 2.453,
+          "y": 2.1422999999999996,
+          "z": 0.8012
+        },
+        "size": {
+          "width": 1.2,
+          "height": 0.35
+        },
+        "rotationY": 270,
+        "fontSize": 0.3
+      }
+    },
+    {
+      "seat": "brown",
+      "zones": [
+        {
+          "id": "seat-zone-brown-0",
+          "position": {
+            "x": 1.6024,
+            "y": 2.1422999999999996,
+            "z": 2.003
+          },
+          "size": {
+            "x": 1.5024,
+            "z": 0.5
+          },
+          "rotationY": 180
+        }
+      ],
+      "label": {
+        "position": {
+          "x": 1.6024,
+          "y": 2.1422999999999996,
+          "z": 2.453
+        },
+        "size": {
+          "width": 1.2,
+          "height": 0.35
+        },
+        "rotationY": 180,
+        "fontSize": 0.3
+      }
+    }
+  ],
+  "packRefs": [
+    {
+      "role": "room",
+      "packId": "modern-room",
+      "version": "1.0.2",
+      "commitSha": "ab4f42dcb72b1109e1f626a84a2a6380c487ee69"
+    },
+    {
+      "role": "table",
+      "packId": "square-table",
+      "version": "0.1.6",
+      "commitSha": "5edd2ce14484442250b63fe47df3abb75ab5200c"
+    }
+  ]
+}
